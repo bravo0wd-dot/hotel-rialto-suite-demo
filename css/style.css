@@ -815,12 +815,16 @@ strong {
    ========================================================================== */
 .services {
     padding: var(--space-16) 0;
+    width: 100%;
+    overflow-x: hidden;
 }
 
 .services__container {
     max-width: var(--container-max);
     margin: 0 auto;
     padding: 0 var(--container-padding);
+    width: 100%;
+    box-sizing: border-box;
 }
 
 /* Bloque protagonista: Transporte al Aeropuerto */
@@ -836,6 +840,9 @@ strong {
     margin-bottom: var(--space-12);
     position: relative;
     overflow: hidden;
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .services__feature::before {
@@ -846,10 +853,6 @@ strong {
     right: 0;
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--color-bronce), transparent);
-}
-
-.services__feature-content {
-    color: var(--color-marfil);
 }
 
 .services__feature-title {
@@ -866,6 +869,15 @@ strong {
     color: var(--color-piedra);
     margin-bottom: var(--space-6);
     max-width: 520px;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.services__feature-content {
+    color: var(--color-marfil);
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
 }
 
 .services__feature-visual {
@@ -1809,8 +1821,38 @@ img[loading="lazy"].loaded {
         max-width: none;
     }
 
+    .services__feature-content {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+        word-wrap: break-word;
+    }
+
+    .services__feature-content p {
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+    .services__feature-title {
+        white-space: normal;
+        word-wrap: break-word;
+    }
+
+    #transport-whatsapp {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        box-sizing: border-box;
+        white-space: normal;
+    }
+
     .services__feature-visual {
         order: -1;
+    }
+
+    .services__feature-icon-svg {
+        width: 64px;
+        height: 64px;
     }
 
     .services__grid {
@@ -1944,6 +1986,34 @@ img[loading="lazy"].loaded {
 
     .hero__actions .btn {
         width: 100%;
+    }
+
+    .services__feature-content {
+        padding: 0;
+    }
+
+    .services__feature {
+        padding: var(--space-4);
+    }
+
+    .services__feature-title {
+        font-size: var(--fs-lg);
+    }
+
+    .services__feature-text {
+        font-size: var(--fs-sm);
+        margin-bottom: var(--space-4);
+    }
+
+    #transport-whatsapp {
+        padding: var(--space-3) var(--space-5);
+        font-size: var(--fs-sm);
+        min-height: 44px;
+    }
+
+    .services__feature-icon-svg {
+        width: 48px;
+        height: 48px;
     }
 }
 
