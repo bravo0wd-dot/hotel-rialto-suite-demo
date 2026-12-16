@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hotel Rialto Suite - Descanso práctico en Pasto, a pasos de la Terminal. Habitaciones desde $40.000 COP, transporte al aeropuerto, restaurante y parqueadero.">
+    <title>Hotel Rialto Suite | Pasto, Nariño</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 1. AVISO DE TEMPORADA -->
+    <header class="season-banner" role="banner">
+        <div class="season-banner__content">
+            <span class="season-banner__icon" aria-hidden="true">★</span>
+            <p class="season-banner__text">Temporada alta · Carnaval de Negros y Blancos (Enero) — Tarifas accesibles cerca de la Terminal.</p>
+            <a href="#" class="season-banner__cta" id="season-whatsapp">Reservar para Carnaval por WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- 2. NAVEGACIÓN PRINCIPAL -->
+    <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="main-nav__container">
+            <a href="#" class="main-nav__brand" aria-label="Hotel Rialto Suite - Inicio">
+                <span class="main-nav__emblem" aria-hidden="true">
+                    <span class="main-nav__emblem-initials">RS</span>
+                </span>
+                <span class="main-nav__name">Rialto Suite</span>
+            </a>
+            <ul class="main-nav__links">
+                <li><a href="#habitaciones" class="main-nav__link">Habitaciones</a></li>
+                <li><a href="#servicios" class="main-nav__link">Servicios</a></li>
+                <li><a href="#carnaval" class="main-nav__link">Carnaval</a></li>
+                <li><a href="#ubicacion" class="main-nav__link">Ubicación</a></li>
+            </ul>
+            <a href="#" class="main-nav__cta" id="nav-whatsapp">Reservar por WhatsApp</a>
+            <button class="main-nav__toggle" aria-expanded="false" aria-controls="main-nav-links" aria-label="Abrir menú">
+                <span class="main-nav__toggle-bar" aria-hidden="true"></span>
+                <span class="main-nav__toggle-bar" aria-hidden="true"></span>
+                <span class="main-nav__toggle-bar" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="main-nav__mobile" id="main-nav-links" role="navigation" aria-label="Menú móvil">
+            <a href="#habitaciones" class="main-nav__mobile-link">Habitaciones</a>
+            <a href="#servicios" class="main-nav__mobile-link">Servicios</a>
+            <a href="#carnaval" class="main-nav__mobile-link">Carnaval</a>
+            <a href="#ubicacion" class="main-nav__mobile-link">Ubicación</a>
+            <a href="#" class="main-nav__mobile-cta" id="mobile-whatsapp">Reservar por WhatsApp</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 3. HERO EDITORIAL -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 id="hero-title" class="hero__title">Descanso práctico en Pasto, a pasos de la Terminal.</h1>
+                    <p class="hero__subtitle">Tarifas desde <strong>$40.000 COP</strong> en el Barrio Venecia, atención cercana y traslado al aeropuerto para viajar sin contratiempos.</p>
+                    <div class="hero__actions">
+                        <a href="#" class="btn btn--primary" id="hero-whatsapp">Reservar por WhatsApp</a>
+                        <a href="#habitaciones" class="btn btn--secondary">Ver habitaciones</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <figure class="hero__image-wrapper">
+                        <img src="img/fachada.jpg" alt="Fachada del Hotel Rialto Suite en Pasto, Barrio Venecia" class="hero__image" loading="eager">
+                        <figcaption class="hero__image-caption" aria-hidden="true">Hotel Rialto Suite · Barrio Venecia, Pasto</figcaption>
+                    </figure>
+                    <div class="hero__highlights">
+                        <div class="hero__highlight">
+                            <span class="hero__highlight-icon" aria-hidden="true">📍</span>
+                            <div>
+                                <strong>Cerca de la Terminal</strong>
+                                <span>Transporte terrestre a pocos pasos</span>
+                            </div>
+                        </div>
+                        <div class="hero__highlight">
+                            <span class="hero__highlight-icon" aria-hidden="true">✈️</span>
+                            <div>
+                                <strong>Traslado al Aeropuerto</strong>
+                                <span>Coordinación directa para vuelos</span>
+                            </div>
+                        </div>
+                        <div class="hero__highlight">
+                            <span class="hero__highlight-icon" aria-hidden="true">🅿️</span>
+                            <div>
+                                <strong>Parqueadero</strong>
+                                <span>Seguridad para su vehículo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HABITACIONES Y TARIFAS -->
+        <section id="habitaciones" class="rooms" aria-labelledby="rooms-title">
+            <div class="rooms__container">
+                <header class="section-header">
+                    <h2 id="rooms-title" class="section-header__title">Habitaciones y Tarifas</h2>
+                    <p class="section-header__subtitle">Opciones funcionales y cómodas para su estadía en Pasto</p>
+                </header>
+
+                <div class="rooms__grid">
+                    <!-- Habitación Matrimonial Económica -->
+                    <article class="room-card" data-room="economica">
+                        <figure class="room-card__image-wrapper">
+                            <img src="img/hab-economica.jpeg" alt="Habitación Matrimonial Económica - Cama doble, TV, Wi-Fi" class="room-card__image" loading="lazy">
+                            <figcaption class="room-card__badge">Desde $40.000 COP / noche</figcaption>
+                        </figure>
+                        <div class="room-card__content">
+                            <h3 class="room-card__title">Habitación Matrimonial Económica</h3>
+                            <p class="room-card__description">Opción funcional y accesible con todo lo esencial para su descanso.</p>
+                            <ul class="room-card__features">
+                                <li>Cama doble</li>
+                                <li>Televisión</li>
+                                <li>Wi-Fi</li>
+                                <li>Agua caliente</li>
+                                <li>Servicio de restaurante</li>
+                            </ul>
+                            <button class="btn btn--outline room-card__cta" data-room-type="economica" data-price="40000">Cotizar por WhatsApp</button>
+                        </div>
+                    </article>
+
+                    <!-- Habitación Matrimonial Tipo Suite -->
+                    <article class="room-card" data-room="suite">
+                        <figure class="room-card__image-wrapper">
+                            <img src="img/hab-suite.jpeg" alt="Habitación Matrimonial Tipo Suite - Mayor espacio y comodidad" class="room-card__image" loading="lazy">
+                            <figcaption class="room-card__badge">Desde $50.000 COP / noche</figcaption>
+                        </figure>
+                        <div class="room-card__content">
+                            <h3 class="room-card__title">Habitación Matrimonial Tipo Suite</h3>
+                            <p class="room-card__description">Mayor espacio y comodidad con facilidad para coordinar traslado al aeropuerto.</p>
+                            <ul class="room-card__features">
+                                <li>Cama doble</li>
+                                <li>Televisión</li>
+                                <li>Wi-Fi</li>
+                                <li>Agua caliente</li>
+                                <li>Servicio de restaurante</li>
+                                <li>Coordinación de traslado al aeropuerto</li>
+                            </ul>
+                            <button class="btn btn--primary room-card__cta" data-room-type="suite" data-price="50000">Cotizar por WhatsApp</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SERVICIOS -->
+        <section id="servicios" class="services" aria-labelledby="services-title">
+            <div class="services__container">
+                <header class="section-header">
+                    <h2 id="services-title" class="section-header__title">Servicios</h2>
+                    <p class="section-header__subtitle">Comodidades pensadas para su tranquilidad</p>
+                </header>
+
+                <!-- Transporte al Aeropuerto (Bloque protagonista) -->
+                <article class="services__feature" aria-labelledby="transport-title">
+                    <div class="services__feature-content">
+                        <h3 id="transport-title" class="services__feature-title">Transporte al Aeropuerto</h3>
+                        <p class="services__feature-text">Coordinamos su traslado directo desde y hacia el aeropuerto Antonio Nariño. Llegue a Pasto sin contratiempos y regrese a su vuelo con la tranquilidad de un servicio puntual y seguro, gestionado directamente desde recepción.</p>
+                        <a href="#" class="btn btn--accent" id="transport-whatsapp">Coordinar traslado por WhatsApp</a>
+                    </div>
+                    <div class="services__feature-visual" aria-hidden="true">
+                        <div class="services__feature-icon">✈️</div>
+                    </div>
+                </article>
+
+                <!-- Grilla de servicios incluidos -->
+                <div class="services__grid" role="list">
+                    <article class="service-card" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">🍽️</div>
+                        <h4 class="service-card__title">Restaurante</h4>
+                        <p class="service-card__text">Comida en el sitio con platos típicos y opciones para todos los gustos. Sin necesidad de salir del hotel.</p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">🅿️</div>
+                        <h4 class="service-card__title">Parqueadero</h4>
+                        <p class="service-card__text">Espacio seguro para su vehículo durante toda la estadía. Tranquilidad para quienes viajan en carro propio.</p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">📶</div>
+                        <h4 class="service-card__title">Wi-Fi</h4>
+                        <p class="service-card__text">Conexión de alta velocidad en habitaciones y áreas comunes para trabajar o mantenerse comunicado.</p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">📺</div>
+                        <h4 class="service-card__title">Televisión</h4>
+                        <p class="service-card__text">Pantalla plana con señal por cable en cada habitación para su entretenimiento.</p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">🚿</div>
+                        <h4 class="service-card__title">Agua Caliente</h4>
+                        <p class="service-card__text">Disponibilidad permanente de agua caliente en duchas y lavamanos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ESPECIAL CARNAVAL DE PASTO -->
+        <section id="carnaval" class="carnaval" aria-labelledby="carnaval-title">
+            <div class="carnaval__container">
+                <div class="carnaval__content">
+                    <header class="section-header section-header--inline">
+                        <h2 id="carnaval-title" class="section-header__title">Carnaval de Negros y Blancos</h2>
+                        <p class="section-header__subtitle">Enero · Temporada alta en Pasto</p>
+                    </header>
+                    <p class="carnaval__text">El Carnaval de Negros y Blancos llena Pasto de color y tradición cada enero. Nuestra ubicación en el Barrio Venecia, a pocos pasos de la Terminal de Transporte Terrestre, le permite acceder fácilmente a los desfiles y eventos principales.</p>
+                    <p class="carnaval__text carnaval__text--emphasis">Reserve con antelación por WhatsApp y asegure su tarifa antes de que suba la demanda o se completen los cupos.</p>
+                    <a href="#" class="btn btn--primary btn--large" id="carnaval-whatsapp">Reservar para Carnaval</a>
+                </div>
+                <div class="carnaval__visual" aria-hidden="true">
+                    <div class="carnaval__pattern"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. GALERÍA Y UBICACIÓN -->
+        <section id="ubicacion" class="gallery-location" aria-labelledby="gallery-title">
+            <div class="gallery-location__container">
+                <!-- Galería -->
+                <div class="gallery">
+                    <header class="section-header">
+                        <h2 id="gallery-title" class="section-header__title">Galería</h2>
+                        <p class="section-header__subtitle">Conozca nuestros espacios</p>
+                    </header>
+                    <div class="gallery__grid" role="list">
+                        <figure class="gallery__item" role="listitem" data-image="img/fachada.jpg">
+                            <img src="img/fachada.jpg" alt="Fachada del Hotel Rialto Suite" class="gallery__image" loading="lazy">
+                            <figcaption class="gallery__caption">Fachada principal</figcaption>
+                        </figure>
+                        <figure class="gallery__item" role="listitem" data-image="img/hab-1.webp">
+                            <img src="img/hab-1.webp" alt="Habitación - Vista 1" class="gallery__image" loading="lazy">
+                            <figcaption class="gallery__caption">Habitación - Vista 1</figcaption>
+                        </figure>
+                        <figure class="gallery__item" role="listitem" data-image="img/hab-2.jpeg">
+                            <img src="img/hab-2.jpeg" alt="Habitación - Vista 2" class="gallery__image" loading="lazy">
+                            <figcaption class="gallery__caption">Habitación - Vista 2</figcaption>
+                        </figure>
+                        <figure class="gallery__item" role="listitem" data-image="img/hab-economica.jpeg">
+                            <img src="img/hab-economica.jpeg" alt="Habitación Matrimonial Económica" class="gallery__image" loading="lazy">
+                            <figcaption class="gallery__caption">Habitación Económica</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Ubicación y Contacto -->
+                <div class="location-contact">
+                    <header class="section-header">
+                        <h2 id="location-title" class="section-header__title">Ubicación y Contacto</h2>
+                        <p class="section-header__subtitle">Nos encuentra en el corazón del Barrio Venecia</p>
+                    </header>
+
+                    <address class="location-contact__address">
+                        <div class="location-contact__main">
+                            <h3 class="location-contact__name">Hotel Rialto Suite</h3>
+                            <p class="location-contact__street">Calle 18 # 8-14, Barrio Venecia</p>
+                            <p class="location-contact__city">Pasto, Nariño, Colombia</p>
+                            <p class="location-contact__reference">A pocos pasos de la Terminal de Transporte Terrestre</p>
+                        </div>
+                        <div class="location-contact__map-wrapper">
+                            <iframe
+                                class="location-contact__map"
+                                src="https://maps.google.com/maps?q=Calle%2018%20%238-14%2C%20Pasto%2C%20Nari%C3%B1o%2C%20Colombia&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                                width="100%"
+                                height="280"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Ubicación del Hotel Rialto Suite en Google Maps">
+                            </iframe>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Rialto+Suite+Calle+18+8-14+Barrio+Venecia+Pasto+Narino+Colombia" target="_blank" rel="noopener noreferrer" class="location-contact__maps-link">Abrir en Google Maps →</a>
+                        </div>
+                    </address>
+
+                    <div class="location-contact__details">
+                        <h3 class="location-contact__details-title">Canales de contacto</h3>
+                        <div class="location-contact__grid">
+                            <a href="#" class="contact-link" id="contact-whatsapp-main">
+                                <span class="contact-link__icon" aria-hidden="true">💬</span>
+                                <div>
+                                    <strong>WhatsApp Principal</strong>
+                                    <span>Respuesta inmediata</span>
+                                </div>
+                            </a>
+                            <a href="tel:+573226156261" class="contact-link">
+                                <span class="contact-link__icon" aria-hidden="true">📞</span>
+                                <div>
+                                    <strong>322 615 6261</strong>
+                                    <span>Celular</span>
+                                </div>
+                            </a>
+                            <a href="tel:+573146939092" class="contact-link">
+                                <span class="contact-link__icon" aria-hidden="true">📞</span>
+                                <div>
+                                    <strong>314 693 9092</strong>
+                                    <span>Celular</span>
+                                </div>
+                            </a>
+                            <a href="tel:+576027350264" class="contact-link">
+                                <span class="contact-link__icon" aria-hidden="true">☎️</span>
+                                <div>
+                                    <strong>602 735 0264</strong>
+                                    <span>Fijo</span>
+                                </div>
+                            </a>
+                            <a href="mailto:hotelrialtosuite@gmail.com" class="contact-link">
+                                <span class="contact-link__icon" aria-hidden="true">✉️</span>
+                                <div>
+                                    <strong>hotelrialtosuite@gmail.com</strong>
+                                    <span>Correo electrónico</span>
+                                </div>
+                            </a>
+                            <a href="https://facebook.com/RialtoSuite" target="_blank" rel="noopener" class="contact-link">
+                                <span class="contact-link__icon" aria-hidden="true">📘</span>
+                                <div>
+                                    <strong>Facebook: Rialto Suite</strong>
+                                    <span>Síganos en redes</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="site-footer__container">
+            <p class="site-footer__brand">RS · Rialto Suite</p>
+            <p class="site-footer__copyright">Calle 18 # 8-14, Barrio Venecia, Pasto, Nariño</p>
+            <p class="site-footer__note">Hecho con cuidado para viajeros que valoran lo esencial.</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <button class="whatsapp-float" id="whatsapp-float" aria-label="Abrir WhatsApp para reserva rápida" title="Reserva rápida por WhatsApp">
+        <span class="whatsapp-float__icon" aria-hidden="true">💬</span>
+        <span class="whatsapp-float__text">WhatsApp</span>
+    </button>
+
+    <!-- Panel rápido de reserva (modal) -->
+    <div class="booking-modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" hidden>
+        <div class="booking-modal__overlay" tabindex="-1"></div>
+        <div class="booking-modal__panel">
+            <header class="booking-modal__header">
+                <h2 id="booking-modal-title" class="booking-modal__title">Reserva rápida por WhatsApp</h2>
+                <button class="booking-modal__close" id="booking-modal-close" aria-label="Cerrar panel de reserva">✕</button>
+            </header>
+            <form class="booking-modal__form" id="booking-form">
+                <div class="form-group">
+                    <label class="form-label">Tipo de habitación</label>
+                    <fieldset class="room-options" role="radiogroup" aria-label="Seleccione tipo de habitación">
+                        <legend class="sr-only">Tipo de habitación</legend>
+                        <label class="room-option">
+                            <input type="radio" name="booking-room" value="economica" class="room-option__input" required>
+                            <span class="room-option__card">
+                                <strong class="room-option__name">Matrimonial Económica</strong>
+                                <span class="room-option__price">$40.000 COP / noche</span>
+                            </span>
+                        </label>
+                        <label class="room-option">
+                            <input type="radio" name="booking-room" value="suite" class="room-option__input" required>
+                            <span class="room-option__card">
+                                <strong class="room-option__name">Matrimonial Tipo Suite</strong>
+                                <span class="room-option__price">$50.000 COP / noche</span>
+                            </span>
+                        </label>
+                    </fieldset>
+                </div>
+                <div class="form-group">
+                    <label for="booking-date" class="form-label">Fecha de llegada</label>
+                    <input type="text" id="booking-date" class="form-input" inputmode="numeric" maxlength="10" placeholder="DD/MM/AAAA" autocomplete="off" required aria-describedby="booking-date-hint">
+                    <div class="date-quick-picks" role="group" aria-label="Accesos rápidos de fecha">
+                        <button type="button" class="date-quick" data-date="today">Hoy</button>
+                        <button type="button" class="date-quick" data-date="tomorrow">Mañana</button>
+                        <button type="button" class="date-quick" data-date="carnaval">Para Carnaval (Enero)</button>
+                    </div>
+                    <span id="booking-date-hint" class="form-hint" aria-live="polite"></span>
+                </div>
+                <div class="form-group form-group--checkbox">
+                    <label class="form-checkbox">
+                        <input type="checkbox" id="booking-transport" class="form-checkbox__input">
+                        <span class="form-checkbox__check" aria-hidden="true"></span>
+                        <span class="form-checkbox__label">Requiero traslado al aeropuerto</span>
+                    </label>
+                </div>
+                <div class="booking-modal__actions">
+                    <button type="button" class="btn btn--secondary booking-modal__cancel" id="booking-modal-cancel">Cancelar</button>
+                    <button type="submit" class="btn btn--primary">Enviar por WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Lightbox para galería -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+        <div class="lightbox__overlay" tabindex="-1"></div>
+        <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar imagen">✕</button>
+        <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Imagen anterior">‹</button>
+        <figure class="lightbox__figure">
+            <img src="" alt="" class="lightbox__image" id="lightbox-image">
+            <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Imagen siguiente">›</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
